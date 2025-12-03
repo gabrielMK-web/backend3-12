@@ -1,0 +1,8 @@
+# Node modules
+node_modules/
+
+# Lock file
+package-lock.json
+
+# Banco SQLite 
+src/db/database.sqlite
